@@ -18,4 +18,9 @@
 
 *sys-fs/squashfs-tools
 
+#
+# Cronie is a standard UNIX daemon cron based on the original vixie-cron https://github.com/cronie-crond/cronie
+#
+*sys-process/cronie
+
 *sys-process/htop
