@@ -1,0 +1,2 @@
+# required by app-crypt/swtpm-0.10.2::gentoo
+>=net-libs/gnutls-3.8.13 pkcs11 tools

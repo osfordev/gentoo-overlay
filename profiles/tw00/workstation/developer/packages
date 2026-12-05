@@ -2,3 +2,8 @@
 # NVIDIA container runtime toolkit https://github.com/NVIDIA/container-toolkit
 #
 *app-containers/nvidia-container-toolkit
+
+#
+# Libtpms-based TPM emulator https://github.com/stefanberger/swtpm
+#
+*app-crypt/swtpm
